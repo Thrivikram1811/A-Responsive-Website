@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A fully responsive, modern website built with HTML, CSS, and JavaScript." />
+  <meta name="author" content="Your Name" />
+  <title>Responsive Website</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ── NAV ── -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">Folio<span>.</span></a>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__content">
+      <span class="hero__tag reveal">Creative Studio</span>
+      <h1 class="hero__title reveal">
+        We build<br /><em>digital</em><br />experiences
+      </h1>
+      <p class="hero__sub reveal">
+        Award-winning design &amp; development for brands that refuse to be ordinary.
+      </p>
+      <div class="hero__cta reveal">
+        <a href="#work" class="btn btn--primary">View Work</a>
+        <a href="#contact" class="btn btn--ghost">Get in touch</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__text">
+          <h2 class="section-title reveal">About Us</h2>
+          <p class="reveal">
+            We are a multidisciplinary design and engineering studio working at the intersection
+            of craft and technology. Founded in 2020, we partner with startups, scale-ups, and
+            established brands to shape exceptional digital products.
+          </p>
+          <p class="reveal">
+            Our process is rooted in research, driven by curiosity, and refined through iteration.
+            Every project is a collaboration — we work alongside your team, not above it.
+          </p>
+          <div class="about__stats reveal">
+            <div class="stat"><span class="stat__num">80+</span><span class="stat__lbl">Projects</span></div>
+            <div class="stat"><span class="stat__num">40+</span><span class="stat__lbl">Clients</span></div>
+            <div class="stat"><span class="stat__num">5★</span><span class="stat__lbl">Avg. Rating</span></div>
+          </div>
+        </div>
+        <div class="about__visual reveal">
+          <div class="about__card">
+            <div class="about__card-inner">
+              <div class="about__shape about__shape--1"></div>
+              <div class="about__shape about__shape--2"></div>
+              <div class="about__shape about__shape--3"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── WORK ── -->
+  <section class="work section" id="work">
+    <div class="container">
+      <h2 class="section-title reveal">Selected Work</h2>
+      <div class="work__grid">
+        <article class="work-card reveal" data-index="01">
+          <div class="work-card__thumb work-card__thumb--a"></div>
+          <div class="work-card__info">
+            <span class="work-card__cat">Branding · Web</span>
+            <h3>Nova Analytics Platform</h3>
+            <p>End-to-end brand identity and React dashboard for a Series B analytics SaaS.</p>
+          </div>
+        </article>
+        <article class="work-card reveal" data-index="02">
+          <div class="work-card__thumb work-card__thumb--b"></div>
+          <div class="work-card__info">
+            <span class="work-card__cat">E-Commerce · Mobile</span>
+            <h3>Bloom Marketplace</h3>
+            <p>Responsive PWA storefront with personalised recommendations and 0.8 s LCP.</p>
+          </div>
+        </article>
+        <article class="work-card reveal" data-index="03">
+          <div class="work-card__thumb work-card__thumb--c"></div>
+          <div class="work-card__info">
+            <span class="work-card__cat">Product · UX</span>
+            <h3>Orion CRM</h3>
+            <p>Full UX redesign reducing onboarding time by 60 % for 12 000 daily active users.</p>
+          </div>
+        </article>
+        <article class="work-card reveal" data-index="04">
+          <div class="work-card__thumb work-card__thumb--d"></div>
+          <div class="work-card__info">
+            <span class="work-card__cat">Motion · 3D</span>
+            <h3>Pulse Editorial</h3>
+            <p>Immersive scroll-driven storytelling experience built with WebGL and GSAP.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SERVICES ── -->
+  <section class="services section" id="services">
+    <div class="container">
+      <h2 class="section-title reveal">What We Do</h2>
+      <div class="services__list">
+        <div class="service-item reveal">
+          <span class="service-item__num">01</span>
+          <div class="service-item__body">
+            <h3>UX &amp; Product Design</h3>
+            <p>Research, wireframes, prototypes, and polished UI systems that convert visitors into customers.</p>
+          </div>
+        </div>
+        <div class="service-item reveal">
+          <span class="service-item__num">02</span>
+          <div class="service-item__body">
+            <h3>Web Development</h3>
+            <p>Performant, accessible, and SEO-ready websites using modern HTML, CSS, and JavaScript frameworks.</p>
+          </div>
+        </div>
+        <div class="service-item reveal">
+          <span class="service-item__num">03</span>
+          <div class="service-item__body">
+            <h3>Brand Identity</h3>
+            <p>Strategy-led visual identities: logo, typography, colour, and comprehensive brand guidelines.</p>
+          </div>
+        </div>
+        <div class="service-item reveal">
+          <span class="service-item__num">04</span>
+          <div class="service-item__body">
+            <h3>Motion &amp; 3D</h3>
+            <p>Cinematic animations, interactive 3D scenes, and scroll-driven experiences that leave a lasting impression.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact__inner reveal">
+        <h2 class="section-title">Let's Talk</h2>
+        <p>Have a project in mind? We'd love to hear about it. Drop us a line and we'll get back to you within 24 hours.</p>
+        <form class="contact__form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Jane Smith" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="New project enquiry" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about your project…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary">Send Message</button>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__left">
+        <a href="#" class="nav__logo">Folio<span>.</span></a>
+        <p>Crafting digital experiences<br />with intent and precision.</p>
+      </div>
+      <div class="footer__links">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__links">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="#">GitHub</a></li>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">Twitter / X</a></li>
+          <li><a href="#">Dribbble</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; <span id="year"></span> Folio Studio. All rights reserved.</p>
+      <p>Built with HTML · CSS · JS</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
